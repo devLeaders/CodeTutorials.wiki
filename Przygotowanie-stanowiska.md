@@ -1,6 +1,6 @@
 **Przeglądarki**: (wymagane co najmniej te obie) 
-https://www.google.com/intl/pl_pl/chrome/
-https://www.mozilla.org/pl/firefox/new/
+- https://www.google.com/intl/pl_pl/chrome/
+- https://www.mozilla.org/pl/firefox/new/
 
 **Git**:
 https://git-scm.com/downloads
@@ -23,15 +23,15 @@ https://github.com/nvm-sh/nvm
 
 **node**: 
 uwaga! trzeba to zrobić w ten sposób. Jeśli ktoś już posiada node musi go odinstalować.
-nvm install 10.16.3
-nvm use 10.16.3
+- nvm install 10.16.3
+- nvm use 10.16.3
 
 **Paczki npm**:
-npm i -g yarn
-npm install -g gulp
-npm i -g solidarity solidarity-react-native
-npm i -g @nestjs/cli
-npm i -g typescript
+- npm i -g yarn
+- npm install -g gulp
+- npm i -g solidarity solidarity-react-native
+- npm i -g @nestjs/cli
+- npm i -g typescript
 
 **fastlane**:
 https://docs.fastlane.tools/getting-started/ios/setup/
@@ -46,6 +46,6 @@ Z tej strony https://facebook.github.io/react-native/docs/getting-started wykona
 - 3.Configure the ANDROID_HOME environment variable
 - 4.Add platform-tools to Path
 
-**Postman **/ **Insomnia**: (do wyboru kto co woli)
+**Postman** / **Insomnia**: (do wyboru kto co woli)
 https://www.getpostman.com/
 https://insomnia.rest/
