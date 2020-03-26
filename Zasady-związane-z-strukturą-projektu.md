@@ -68,10 +68,10 @@ W pliku odwołujemy się w ten sposób do obrazów  <Search source={{uri:'ic_sea
 Nie podajemy importa, ani nic innego dlatego, że w ten sposób po dodaniu do Xcoda obrazków od razu będą działać w projekcie. 
 6. Jeżeli tworzymy style dla Text to tworzymy go w ten sposób:
 **Dobrze**:  
-export const FilterList = styled(MyText)({
+`export const FilterList = styled(MyText)({
     fontSize: FontSize.NORMAL,
     fontWeight: FontWeight.BOLD,
     color: Color.DARKGREY,
-})
+})`
 
 MyText- to globalny styl, zawierający fontFamily: Montserrat i tylko tego fontu należy używać w projekcie.
