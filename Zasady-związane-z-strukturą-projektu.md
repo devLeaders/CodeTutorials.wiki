@@ -66,8 +66,8 @@ color:${Color.starBackground}
 5. Obrazki do projektu umieszczamy w katalogu android/app/src/main/res/drawable 
 W pliku odwołujemy się w ten sposób do obrazów  <Search source={{uri:'ic_search'}}/>
 Nie podajemy importa, ani nic innego dlatego, że w ten sposób po dodaniu do Xcoda obrazków od razu będą działać w projekcie. 
-6. Jeżeli tworzymy style dla Text to tworzymy go w ten sposób 
-**Dobrze**:
+6. Jeżeli tworzymy style dla Text to tworzymy go w ten sposób:
+**Dobrze**:  
 export const FilterList = styled(MyText)({
     fontSize: FontSize.NORMAL,
     fontWeight: FontWeight.BOLD,
