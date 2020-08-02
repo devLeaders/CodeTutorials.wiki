@@ -14,6 +14,9 @@ https://www.python.org/downloads/windows/
 **Ruby**:
 https://rubyinstaller.org/
 
+**PostgresSQL**:
+https://www.postgresql.org/download/
+
 **NVM**:
 (dla windows)
 https://github.com/coreybutler/nvm-windows
@@ -32,10 +35,10 @@ uwaga! trzeba to zrobić w ten sposób. Jeśli ktoś już posiada node musi go o
 - npm i -g solidarity solidarity-react-native
 - npm i -g @nestjs/cli
 - npm i -g typescript
+- npm i -g lerna
+- npm i -g ts-node
+- npm i -g nodemon
 
-**fastlane**:
-https://docs.fastlane.tools/getting-started/ios/setup/
-gem install fastlane -NV
 
 **IDE**:
 https://code.visualstudio.com/
