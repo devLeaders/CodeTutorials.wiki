@@ -16,6 +16,7 @@ BLACK = "black",
 RED = "red"  
 }
 `
+7. lerna add nazwa_biblioteki --scope=@project/nazwa_czesci_projektu np. lerna add yup --scope=@project/frontend  (nie używamy npm install) 
 
 ## Front
 1. Nazwy plików ts i tsx zawsze dużymi literami. np. User.ts , UserTooltip.tsx. Rozszerzenie tsx mają mieć tylko pliki w których używamy JSX. 
