@@ -76,3 +76,15 @@ Nie podajemy importa, ani nic innego dlatego, że w ten sposób po dodaniu do Xc
 })`
 
 MyText- to globalny styl, zawierający fontFamily: Montserrat i tylko tego fontu należy używać w projekcie.
+
+6. Gdy dodajemy cienie do klasy robimy to w następujący sposób:
+**Dobrze**:  
+`...getShadowStyle(5, Color.LIGHTGREYX,1),`
+Używamy do tego klasy getShadowStyle
+
+7. Nawigacja:
+ - dodając nowy ekran, który ma zawierać dolną nawigacje, a który ma nie występować na dolnym pasku robimy to w następujący sposób, pomijając 
+ dodanie do tablicy IconsMenu dodanie ikonki. Dodajemy go do TabNavigation.
+**Dobrze**:  
+`  <Tab.Screen name={NavigationName.SINGLEMOVIE} component={SingleMovie} />`
+- dodając nowy ekran, który ma nie zawierać dolnej nawigacji umieszczamy go w AuthorizationNavigation.
